@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="João Guerra, full-stack developer building with AI">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="João Guerra, full-stack &amp; AI developer">
   <style>
     .panel { fill: #1d2421 } .chat { fill: #121715 } .ink { fill: #eff3f0 } .muted { fill: #abb7b0 }
     .soft { fill: #4d7f67 } .main { fill: #63c096 } .on-main { fill: #12211a } .accent { fill: #f98b6b }
@@ -29,7 +29,7 @@
   <rect class="panel" width="1200" height="400" rx="16"/>
   <g font-family="'Avenir Next', Avenir, 'Segoe UI', Roboto, 'Noto Sans', Helvetica, Arial, sans-serif">
     <text class="ink" x="64" y="196" font-size="72" font-weight="700" letter-spacing="-1.5">João Guerra</text>
-    <text class="muted" x="66" y="248" font-size="30">Full-stack developer, building with AI</text>
+    <text class="muted" x="66" y="248" font-size="30">Full-stack &amp; AI developer</text>
     <rect class="chat" x="632" y="28" width="528" height="344" rx="14"/>
     <circle class="main" cx="664" cy="56" r="7"/>
     <text class="ink" x="684" y="64" font-size="23" font-weight="600">Ask my portfolio</text>
