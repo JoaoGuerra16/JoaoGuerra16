@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 0 1160 400" role="img" aria-label="Hi, I’m João, full-stack &amp; AI developer">
+  <style>
+    .panel { fill: #1d2421 } .chat { fill: #161b22; stroke: #30363d; stroke-width: 1.5 } .ink { fill: #eff3f0 } .muted { fill: #abb7b0 }
+    .soft { fill: #4d7f67 } .main { fill: #63c096 } .on-main { fill: #12211a } .accent { fill: #f98b6b }
+    .field { fill: #0d1117; stroke: #30363d; stroke-width: 1.5 } .rule { fill: none; stroke: #30363d; stroke-width: 2 }
+    .arrow { fill: none; stroke: #12211a; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round }
+    .scene { opacity: 0; animation: scene 24s infinite both }
+    .s0 { opacity: 1 }
+    .typed { opacity: 0; animation: typed 24s infinite both }
+    .sent { animation: sent 24s infinite both }
+    .dots { opacity: 0; animation: dots 24s infinite both }
+    .answer { animation: answer 24s infinite both }
+    .hint { animation: hint 6s infinite both }
+    .s1, .s1 * { animation-delay: 6s }
+    .s2, .s2 * { animation-delay: 12s }
+    .s3, .s3 * { animation-delay: 18s }
+    @keyframes scene { 0%, 24% { opacity: 1 } 25%, 100% { opacity: 0 } }
+    @keyframes typed {
+      0%, 1% { opacity: 1; clip-path: inset(-10px 100% -10px 0); animation-timing-function: steps(22) }
+      5.5% { opacity: 1; clip-path: inset(-10px 0 -10px 0) }
+      6.7% { opacity: 1 } 6.8%, 100% { opacity: 0 }
+    }
+    @keyframes sent { 0%, 6.7% { opacity: 0; transform: translateY(24px) } 8%, 100% { opacity: 1; transform: none } }
+    @keyframes dots { 0%, 8.5% { opacity: 0 } 9%, 11% { opacity: 1 } 11.5%, 100% { opacity: 0 } }
+    @keyframes answer { 0%, 11.5% { opacity: 0 } 12.5%, 100% { opacity: 1 } }
+    @keyframes hint { 0%, 27% { opacity: 0 } 30%, 97% { opacity: 1 } 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .hint, .scene, .scene * { animation: none } }
+  </style>
+  <g font-family="'Avenir Next', Avenir, 'Segoe UI', Roboto, 'Noto Sans', Helvetica, Arial, sans-serif">
+    <text class="ink" x="24" y="196" font-size="72" font-weight="700" letter-spacing="-1.5">Hi, I’m João</text>
+    <text class="muted" x="26" y="248" font-size="30">Full-stack &amp; AI developer</text>
+    <rect class="chat" x="632" y="28" width="528" height="344" rx="14"/>
+    <circle class="main" cx="664" cy="56" r="7"/>
+    <text class="ink" x="684" y="64" font-size="23" font-weight="600">Ask my portfolio</text>
+    <path class="rule" d="M632 84H1160"/>
+    <rect class="field" x="652" y="294" width="488" height="58" rx="12"/>
+    <rect class="accent" x="1088" y="302" width="44" height="42" rx="8"/>
+    <path class="arrow" d="M1110 333V313M1101 322l9-9 9 9"/>
+    <g font-size="27">
+      <text class="muted hint" x="676" y="331">Ask a question</text>
+    <g class="scene s0">
+      <text class="ink typed" x="676" y="331">Who is João?</text>
+      <g class="sent">
+        <rect class="main" x="925" y="104" width="211" height="52" rx="14"/>
+        <text class="on-main" x="1030.5" y="139" text-anchor="middle">Who is João?</text>
+      </g>
+      <g class="soft dots"><circle cx="666" cy="195" r="6"/><circle cx="688" cy="195" r="6"/><circle cx="710" cy="195" r="6"/></g>
+      <g class="ink answer"><text x="658" y="204">A full-stack developer with a</text><text x="658" y="242">degree in Computer Engineering.</text></g>
+    </g>
+    <g class="scene s1">
+      <text class="ink typed" x="676" y="331">What tech does João use?</text>
+      <g class="sent">
+        <rect class="main" x="762" y="104" width="374" height="52" rx="14"/>
+        <text class="on-main" x="949" y="139" text-anchor="middle">What tech does João use?</text>
+      </g>
+      <g class="soft dots"><circle cx="666" cy="195" r="6"/><circle cx="688" cy="195" r="6"/><circle cx="710" cy="195" r="6"/></g>
+      <g class="ink answer"><text x="658" y="204">Front end: React and TypeScript.</text><text x="658" y="242">Back end: Node.js, FastAPI, .NET.</text></g>
+    </g>
+    <g class="scene s2">
+      <text class="ink typed" x="676" y="331">What about AI?</text>
+      <g class="sent">
+        <rect class="main" x="898" y="104" width="238" height="52" rx="14"/>
+        <text class="on-main" x="1017" y="139" text-anchor="middle">What about AI?</text>
+      </g>
+      <g class="soft dots"><circle cx="666" cy="195" r="6"/><circle cx="688" cy="195" r="6"/><circle cx="710" cy="195" r="6"/></g>
+      <g class="ink answer"><text x="658" y="204">Agents, computer vision, language</text><text x="658" y="242">processing and generative AI.</text></g>
+    </g>
+    <g class="scene s3">
+      <text class="ink typed" x="676" y="331">Where can I see more?</text>
+      <g class="sent">
+        <rect class="main" x="802" y="104" width="334" height="52" rx="14"/>
+        <text class="on-main" x="969" y="139" text-anchor="middle">Where can I see more?</text>
+      </g>
+      <g class="soft dots"><circle cx="666" cy="195" r="6"/><circle cx="688" cy="195" r="6"/><circle cx="710" cy="195" r="6"/></g>
+      <g class="ink answer"><text x="658" y="204">Click here to open the portfolio.</text></g>
+    </g>
+    </g>
+  </g>
+</svg>
