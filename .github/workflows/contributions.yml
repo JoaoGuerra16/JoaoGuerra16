@@ -10,7 +10,7 @@ on:
       - .github/workflows/contributions.yml
 
 permissions:
-  contents: write           # needed to save the new images in this repository
+  contents: write           # needed to save the new data in this repository
 
 concurrency:
   group: contributions
@@ -22,17 +22,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Draw the graph
+      - name: Read the contributions
         run: python3 scripts/contributions.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           LOGIN: ${{ github.repository_owner }}
 
-      - name: Save the images if they changed
+      - name: Save the data if it changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add contributions-light.svg contributions-dark.svg
+          git add contributions.json
           if git diff --cached --quiet; then
             echo "Nothing changed."
           else
